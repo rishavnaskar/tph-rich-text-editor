@@ -1,0 +1,10 @@
+node_modules
+dist
+coverage
+
+# local editor / tooling state
+.vscode
+.idea
+.DS_Store
+*.local
+.vite
